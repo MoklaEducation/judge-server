@@ -1,5 +1,5 @@
 {
   "repository": "https://git.home.arpa/MoklaEducation/moj-judge-server",
   "target": "judge-server",
-  "parent": "registry.home.arpa/dmoj/runtimes-tier1@sha256:ddf401f6c2d78478a27db329e856fcb810ddd53684dab211cb8b07cf7bd6ed15"
+  "parent": "registry.home.arpa/dmoj/runtimes-tier1@sha256:1c5039924304cb3917f9f7cf240073d747d935017e1bb297ea80a3a810ff779c"
 }

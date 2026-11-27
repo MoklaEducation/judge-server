@@ -11,6 +11,13 @@
 *.egg-info
 dist
 build
+!/build/
+/build/*
+!/build/image.json
+!/build/packages.lock.json
+!/build/dependencies.json
+!/build/entrypoint.sh
+!/build/README.md
 eggs
 parts
 bin

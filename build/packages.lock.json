@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "runtime_image": "registry.home.arpa/dmoj/runtimes-tier1@sha256:ddf401f6c2d78478a27db329e856fcb810ddd53684dab211cb8b07cf7bd6ed15",
+  "source": {
+    "repository": "MoklaEducation/judge-server",
+    "commit": "1245dc4158dbb9e906c4c103e1ea939e012ee79b"
+  },
+  "extra_requirements": [
+    "Cython==3.3.1",
+    "setuptools==80.9.0",
+    "wheel==0.45.1"
+  ],
+  "wheels": [
+    {
+      "name": "Cython",
+      "version": "3.3.1",
+      "sha256": "7a6c191617853f2e0d5936c73f5d5cd096548f4d9e0fa37612ef721591c42cb3"
+    },
+    {
+      "name": "Pygments",
+      "version": "2.21.0",
+      "sha256": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9"
+    },
+    {
+      "name": "pylru",
+      "version": "1.3.3",
+      "sha256": "fd38347aea3e7e91bd8244192e0ff913326f2193b665ffd09cf8040991f86630"
+    },
+    {
+      "name": "PyYAML",
+      "version": "6.0.3",
+      "sha256": "c458b6d084f9b935061bc36216e8a69a7e293a2f1e68bf956dcd9e6cbcd143f5"
+    },
+    {
+      "name": "setproctitle",
+      "version": "1.3.8",
+      "sha256": "4d6a0245679b74e0fda974edb672cd1f2351b0d762279b6776ca3a065c9322a4"
+    },
+    {
+      "name": "setuptools",
+      "version": "80.9.0",
+      "sha256": "062d34222ad13e0cc312a4c02d73f059e86a4acbfbdea8f8f76b28c99f306922"
+    },
+    {
+      "name": "termcolor",
+      "version": "3.3.0",
+      "sha256": "cf642efadaf0a8ebbbf4bc7a31cec2f9b5f21a9f726f4ccbb08192c9c26f43a5"
+    },
+    {
+      "name": "watchdog",
+      "version": "7.0.0",
+      "sha256": "e48cacca21a7e35711552686f1fd9f17b5ff9662bbe807d69b5e1b02a81462ab"
+    },
+    {
+      "name": "wheel",
+      "version": "0.45.1",
+      "sha256": "708e7481cc80179af0e556bbf0cc00b8444c7321e2700b8d8580231d13017248"
+    }
+  ],
+  "requirements_sha256": "a7d350efc3b755ba40506c0f632bd7bd3db6afff5929fbdab5b01e552b358373",
+  "resolver_sha256": "760e2a32fdff00c2343c5388e0d52655e2954f6ee5b02e179864763d174c48ff",
+  "scope": "Pinned Python wheel artifacts for offline judge build; compiler/runtime executables are provided by the locked Tier 1 image."
+}

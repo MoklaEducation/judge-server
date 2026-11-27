@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "component": "judge-server",
+  "lock_sha256": "cf3319075b84d48230d9c998d763d075137cd915069d45b2c23778538fd9bff9",
+  "region": "garage",
+  "bundle": {
+    "format": "tar.gz",
+    "url": "https://s3.home.arpa/dmoj-build-inputs/dependencies/judge-server/cf3319075b84d48230d9c998d763d075137cd915069d45b2c23778538fd9bff9/bundle.tar.gz",
+    "sha256": "febf1e3fdeb0f4ac88604eb9825f7623cdf11a77eccfdc724d025146d33e37d4",
+    "size": 6788776
+  },
+  "declarations": {
+    "setup.py": "88f3c942067e8aa3ba68556126902e1a4aad86afc0bdec72e05dfd6eab1aeab3",
+    "requirements.txt": "df7c02ee2695219e1c48100542330d07637f03ad98f71499b070d100eda152fb",
+    "pyproject.toml": "b8128c307b6fef4cccd995a45b396effbe6f34990744cf6a23fb83de5ddd56e5"
+  }
+}
